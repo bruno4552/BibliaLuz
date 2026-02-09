@@ -1,0 +1,22 @@
+
+{
+  "name": "BibliaLuz - Bíblia & Discipulado",
+  "short_name": "BibliaLuz",
+  "description": "Uma Bíblia completa com jornada de discipulado personalizada para novos convertidos.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#0F172A",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3389/3389201.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3389/3389201.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
